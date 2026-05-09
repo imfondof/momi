@@ -1,0 +1,67 @@
+name: momi
+description: "A dedicated client for Xiaomi MiMo AI models"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_bloc: ^9.1.0
+
+  # Dependency Injection
+  get_it: ^8.0.3
+
+  # Routing
+  go_router: ^14.8.1
+
+  # HTTP Client
+  dio: ^5.7.0
+
+  # Local Database (SQLite via Drift ORM)
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.28
+  sqlite3: ^2.7.3
+
+  # Secure Storage (API keys)
+  flutter_secure_storage: ^9.2.4
+
+  # Settings Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Immutable Data Classes
+  freezed_annotation: ^2.4.4
+
+  # JSON Serialization
+  json_annotation: ^4.9.0
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.19.0
+  path_provider: ^2.1.5
+  collection: ^1.19.0
+
+  # Audio Playback (TTS)
+  just_audio: ^0.9.42
+  path: ^1.9.1
+  gpt_markdown: ^1.0.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code Generation
+  build_runner: ^2.4.14
+  drift_dev: ^2.22.1
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true

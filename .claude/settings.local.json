@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:platform.xiaomimimo.com)",
+      "Bash(flutter --version)",
+      "Bash(flutter pub *)",
+      "Bash(dart *)",
+      "Bash(flutter analyze *)"
+    ]
+  }
+}
